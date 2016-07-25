@@ -2,7 +2,7 @@
 
 | Nº | Denominação do Campo                                               | Conteúdo                                                           | Tamanho | Posição Inicial | Posição Final | Formato |
 |----|--------------------------------------------------------------------|--------------------------------------------------------------------|---------|-----------------|---------------|---------|
-| 01 | Tipo                                                               | "10"                                                               | 02      | 1               | 2             | N       |
+| 01 | Tipo                                                               | "10"                                                               |  2      | 1               | 2             | N       |
 | 02 | CGC/MF                                                             | CGC/MF do estabelecimento informante                               | 14      | 3               | 16            | N       |
 | 03 | Inscrição Estadual                                                 | Inscrição estadual do estabelecimento informante                   | 14      | 17              | 30            | X       |
 | 04 | Nome do Contribuinte                                               | Nome comercial (razão social / denominação) do contribuinte        | 35      | 31              | 65            | X       |

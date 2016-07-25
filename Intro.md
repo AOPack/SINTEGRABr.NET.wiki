@@ -1,1 +1,1 @@
-Olá, bem-vindo ao projeto SintegraBr.
+Olá, bem-vindo(a) ao projeto SintegraBr.

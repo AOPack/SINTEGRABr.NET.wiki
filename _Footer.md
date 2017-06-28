@@ -1,3 +1,3 @@
-Quer imprimir essa Wiki? Use o [gitprint.com] (https://gitprint.com/)
+Quer imprimir essa Wiki? Use o [gitprint.com](https://gitprint.com/)
 
-Copie a URL atual, substitua _**github.com**_ por _**gitprint.com**_ e voilá!
+Copie a URL atual, substitua ***github.com*** por ***gitprint.com*** e voilá!
